@@ -1,0 +1,6 @@
+# Project dependencies
+# Add your required packages here, for example:
+# pandas
+# numpy
+# matplotlib
+# jupyter 
